@@ -160,7 +160,7 @@ http://127.0.0.1:5000/
 
 ## 🎓 Author
 
-**Yashvanth G**
+**D Karthik**
 CSE Student, Lovely Professional University (LPU)
 
 * LinkedIn
